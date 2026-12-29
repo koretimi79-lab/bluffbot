@@ -1,0 +1,31 @@
+{
+  "iterations": 2000,
+  "situations": 288,
+  "leduc_value": -0.0856026946682861,
+  "exploitability": {
+    "trained bot": 8.199634631678859e-05,
+    "original CFR": 0.006567514162498969,
+    "random": 2.373611111111111,
+    "always calls": 1.4666666666666666,
+    "honest": 0.8666666666666666,
+    "best without bluffing": 0.044993450979885136
+  },
+  "bot_chips_per_hand_against": {
+    "random": 0.7070946966041163,
+    "always calls": 0.6330758887387105,
+    "honest": 0.14266941468205815,
+    "best without bluffing": 0.011899840461172283
+  },
+  "bluffing": {
+    "random start": {
+      "weak_hand_bet_rate": 0.09542986719636402,
+      "share_of_bets_that_bluff": 0.09088711385538902
+    },
+    "honest start": {
+      "weak_hand_bet_rate": 0.09547875765672542,
+      "share_of_bets_that_bluff": 0.09073220169307662
+    }
+  },
+  "kuhn_value": -0.0555556447421717,
+  "kuhn_jack_bluff_after_check": 0.3334926863215904
+}
